@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f8f4" />
+  <meta name="description" content="FreshGPT is a live demo of a smart kitchen assistant that tracks food dates, suggests recipes, and guides you while you cook by voice." />
+  <title>FreshGPT — Live Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="FreshGPT home"><span class="brand-icon">✳</span>FreshGPT</a>
+    <nav aria-label="Main navigation"><a href="#kitchen">Kitchen</a><a href="#voice">Voice assistant</a></nav>
+    <a class="demo-pill" href="#kitchen"><span></span> LIVE DEMO</a>
+  </header>
+
+  <main>
+    <section class="demo-banner" aria-label="Live product demo">
+      <div><span class="demo-kicker">INTERACTIVE PRODUCT DEMO</span><h1>LIVE DEMO</h1></div>
+      <a href="#kitchen">Explore the kitchen <span>↓</span></a>
+    </section>
+
+    <section class="product-hero">
+      <div class="product-copy">
+        <div class="eyebrow">LESS WASTE, MORE WHAT’S FOR DINNER</div>
+        <h2>Know what to use.<br><em>Make something good.</em></h2>
+        <p>FreshGPT keeps track of food in your kitchen, flags what to use soon, and helps you cook with it by voice.</p>
+        <a class="primary-link" href="#kitchen">Explore today’s kitchen <span>↓</span></a>
+      </div>
+      <figure class="hardware-image"><img src="assets/freshgpt-device.jpg" alt="FreshGPT smart kitchen device with a food inventory screen and a camera for recognizing groceries and expiry dates"><figcaption>FreshGPT smart kitchen companion</figcaption></figure>
+    </section>
+
+    <section class="content-grid" id="kitchen" aria-label="FreshGPT demo kitchen">
+      <article class="panel inventory-panel">
+        <div class="panel-heading"><div><div class="eyebrow">SAMPLE KITCHEN</div><h2>Use these first</h2></div><span class="item-count">4 items</span></div>
+        <p class="panel-description">A quick look at what’s in the fridge and when to use it.</p>
+        <div class="item-list">
+          <div class="food-row priority"><span class="food-icon greens">✿</span><div class="food-info"><b>Baby spinach</b><small>Produce drawer</small></div><span class="expiry urgent">Tomorrow</span></div>
+          <div class="food-row"><span class="food-icon dairy">◧</span><div class="food-info"><b>Whole milk</b><small>1 carton · 1 L</small></div><span class="expiry">2 days</span></div>
+          <div class="food-row"><span class="food-icon tofu">▰</span><div class="food-info"><b>Firm tofu</b><small>Fridge shelf</small></div><span class="expiry">3 days</span></div>
+          <div class="food-row"><span class="food-icon eggs">◉</span><div class="food-info"><b>Free-range eggs</b><small>6 eggs</small></div><span class="expiry fresh">9 days</span></div>
+        </div>
+        <div class="inventory-note"><span>!</span> Demo inventory and dates are examples, not a live camera scan.</div>
+      </article>
+
+      <article class="panel recipe-panel">
+        <div class="eyebrow">A GOOD USE FOR THE SPINACH</div>
+        <div class="recipe-art" aria-hidden="true"><div class="plate"><div class="toast"><i class="egg-yolk"></i><i class="leaf leaf-one"></i><i class="leaf leaf-two"></i><i class="leaf leaf-three"></i></div></div><span class="art-spark">✳</span></div>
+        <div class="recipe-copy"><div class="recipe-topline"><span class="recipe-label">TODAY’S IDEA</span><span class="match">15 min · Easy</span></div><h2>Spinach &amp; egg toast</h2><p>Uses spinach, eggs, and a splash of milk. Bread is needed.</p><a class="secondary-link" href="#voice">Cook with FreshGPT <span>→</span></a></div>
+      </article>
+    </section>
+
+    <section class="voice-section" id="voice">
+      <div class="voice-heading-row">
+        <div class="voice-heading">
+          <div class="eyebrow">ELEVENLABS VOICE ASSISTANT</div>
+          <h2>Talk it through, one step at a time.</h2>
+          <p>Ask what to use first, request a recipe from the fridge, or say “next step” as you cook.</p>
+          <div class="suggestion"><span>TRY ASKING</span> “What can I make before the spinach expires?”</div>
+        </div>
+        <button class="exit-voice" id="exitVoice" type="button" aria-label="End the conversation and return to the website"><span>×</span> Exit voice</button>
+      </div>
+      <div class="voice-console" aria-label="FreshGPT live voice conversation">
+        <div class="console-agent">
+          <span class="agent-orb">✳</span>
+          <div><b>FreshGPT</b><span id="voiceStatus" aria-live="polite">Ready when you are. Start talking to ask for a recipe or cooking help.</span></div>
+        </div>
+        <button class="talk-button" id="talkButton" type="button"><span class="mic-mark">♫</span><span id="talkButtonText">Start talking</span></button>
+        <div class="console-hint"><span>●</span> Your browser will ask for microphone access when you start.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#top"><span class="brand-icon">✳</span>FreshGPT</a><span>Demo uses sample kitchen data · No physical device connected</span></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
